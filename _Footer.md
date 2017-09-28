@@ -1,0 +1,1 @@
+![](https://github.com/xver/Shunt/blob/master/doc/IcVerimeter_logo.png)
