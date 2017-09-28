@@ -1,4 +1,4 @@
-! [Welcome to the **Shunt** wiki!](https://github.com/xver/Shunt/blob/master/doc/shunt_logo.png)
+Welcome to the **Shunt** wiki!
 
 The **Shunt** is Open Source Client/Server TCP/IP socket based communication library for SystemVerilog simulation.
 * It aims to enable quick and easy development of communication between stand-alone SystemVerilog simulations and/or external applications
