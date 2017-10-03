@@ -2,7 +2,7 @@ Welcome to the **Shunt** wiki!
 
 icshunt.help@gmail.com
 
-![](https://github.com/xver/Shunt/blob/master/doc/shunt_min_logo.png)
+![](https://github.com/xver/Shunt/blob/master/doc/shunt_min_log.png)
 
 The **Shunt** is Open Source Client/Server TCP/IP socket based communication library for SystemVerilog simulation.
 * It aims to enable quick and easy development of communication between stand-alone SystemVerilog simulations and/or external applications
