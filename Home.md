@@ -10,4 +10,4 @@ The **Shunt** is Open Source Client/Server TCP/IP socket based communication lib
 
 The **Shunt** is available under a "MIT" License. It can be used without restriction in an open-source or commercial application.
 
-https://github.com/xver/Shunt/doc/index.html
+https://github.com/xver/Shunt/blob/master/doc/index.html
