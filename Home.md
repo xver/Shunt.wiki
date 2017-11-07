@@ -13,3 +13,4 @@ The **Shunt** is available under a "MIT" License. It can be used without restric
 - Source doc:
 - https://rawgit.com/xver/Shunt/master/doc/index.html
 - https://rawgit.com/xver/Shunt/master/doc/Shunt_Introduction.pdf
+https://cdn.rawgit.com/xver/Shunt/481164cf/doc/Shunt_Introduction.htm
