@@ -1,4 +1,4 @@
-Welcome to the **SystemVerilog "TCP/IP Shunt" ** wiki!
+Welcome to the **SystemVerilog "TCP/IP Shunt"** wiki!
 
 icshunt.help@gmail.com
 
