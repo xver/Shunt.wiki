@@ -1,9 +1,3 @@
-Welcome to the **SystemVerilog "TCP/IP Shunt"** wiki!
-
-icshunt.help@gmail.com
-
-![](https://github.com/xver/Shunt/blob/master/doc/shut_log_min.png)
-
 # Welcome to the **SystemVerilog "TCP/IP Shunt"**!
 
 ![](https://github.com/xver/Shunt/blob/master/doc/shut_log_min.png)
